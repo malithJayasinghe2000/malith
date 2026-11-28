@@ -33,12 +33,20 @@ export const experiences = [
 
 export const featuredProjects: Project[] = [
   {
+    title: "Rulewise - Legal Checks Inside AI Coding Tools",
+    description: "An MCP server and Claude Code plugin that shows developers which Sri Lankan laws apply to what they are building, how serious each one is, and what to ask a lawyer. It flags issues as features are designed, checks a whole project and writes a report with prioritised fixes, and runs a PDPA 2027 checklist that points to the exact files and lines. Code stays on the user's machine; only short facts are sent and nothing is stored.",
+    tags: ["MCP", "Claude Code Plugin", "Azure Container Apps", "Vercel", "PDPA"],
+    link: "https://legal-mcp.vercel.app/",
+    badge: "Live",
+    image: "/images/rulewise.png"
+  },
+  {
     title: "AI Agent System for E-commerce",
     description: "A multi-agent AI platform for e-commerce with customer support, shopping assistance and dynamic agent routing. Includes an MCP server giving external AI assistants secure, customer-scoped catalogue access, RAG product search on cloud or local models, prompt-injection protection with human handover, and a practice mode where shop owners grade AI replies before going live.",
     tags: ["Python", "LangGraph", "FastAPI", "MCP", "PostgreSQL", "pgvector", "Redis", "Gemini", "Ollama", "Next.js"],
-    link: "https://github.com/malithJayasinghe2000/neura-agents-system",
-    badge: "GitHub",
-    image: "https://opengraph.githubassets.com/1/malithJayasinghe2000/neura-agents-system"
+    link: "https://neura.fiveneurals.com/",
+    badge: "Live",
+    image: "/images/neura.png"
   },
   {
     title: "TheLawyr - Sri Lankan Legal Information Platform",
