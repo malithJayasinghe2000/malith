@@ -198,7 +198,7 @@ export default function Portfolio() {
               <div className="space-y-4 leading-relaxed">
                 <p>
                   I’m a Software Engineer and SLIIT graduate with two years of experience across industry roles and freelance projects.
-                  I work mostly on the backend: APIs, integrations and cloud services with <span className="text-fg">Spring Boot, Node.js, Python and AWS</span>, plus React and Next.js when a product needs a front end.
+                  I work mostly on the backend: APIs, integrations and cloud services with <span className="text-fg">Spring Boot, Node.js, PHP and AWS</span>, plus React and Next.js when a product needs a front end.
                 </p>
                 <p>
                   I’m currently a Junior AI Automation Engineer at <span className="text-fg">Aahaas</span>, where I build and maintain production AI automation systems.
